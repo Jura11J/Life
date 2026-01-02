@@ -1,0 +1,32 @@
+{
+  "package": {
+    "productName": "Life",
+    "version": "0.1.0"
+  },
+  "build": {
+    "beforeDevCommand": "vite dev",
+    "beforeBuildCommand": "vite build",
+    "devPath": "http://localhost:5173",
+    "distDir": "../dist"
+  },
+  "tauri": {
+    "allowlist": {
+      "all": true
+    },
+    "bundle": {
+      "identifier": "com.localfirst.life",
+      "icon": []
+    },
+    "windows": [
+      {
+        "title": "Life Finance",
+        "width": 1280,
+        "height": 840,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  }
+}
